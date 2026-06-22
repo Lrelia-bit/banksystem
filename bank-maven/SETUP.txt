@@ -1,0 +1,20 @@
+Maven 依赖 JAR 包下载说明：
+
+1. 创建 lib 目录：
+   mkdir d:\Java\shixun\bank-maven\lib
+
+2. 下载 MySQL 驱动（选择一种方式）：
+
+方式A：Maven 自动下载（推荐安装 Maven）
+- 安装 Maven 后，在项目目录运行：mvn clean compile
+
+方式B：手动下载
+- 访问：https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar
+- 下载后放到：d:\Java\shixun\bank-maven\lib\
+
+3. 修改 db.properties 配置：
+   打开 src\main\resources\db.properties
+   修改 username 和 password 为你的 MySQL 配置
+
+4. 初始化数据库：
+   运行 MySQL 并执行 src\main\resources\init.sql
